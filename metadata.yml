@@ -1,0 +1,12 @@
+---
+:id: 293996711
+:submitters:
+- :name: Varshini Gottipati
+  :email: vgottip2@ncsu.edu
+:created_at: !ruby/object:ActiveSupport::TimeWithZone
+  utc: 2024-12-03 02:29:43.199082000 Z
+  zone: !ruby/object:ActiveSupport::TimeZone
+    name: America/Los_Angeles
+  time: 2024-12-02 18:29:43.199082000 Z
+:status: processed
+:score: 100.0
